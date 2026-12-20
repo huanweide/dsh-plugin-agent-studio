@@ -40,7 +40,7 @@ dsh plugin --profile <你的profile名> add https://github.com/huanweide/dsh-plu
 到 [Releases](https://github.com/huanweide/dsh-plugin-agent-studio/releases) 下载 `dsh-plugin-agent-studio-<version>.tgz`，DSH 插件页面「从文件安装」或：
 
 ```sh
-dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.2.0.tgz
+dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.2.2.tgz
 ```
 
 ### 方式 C · git 直装
