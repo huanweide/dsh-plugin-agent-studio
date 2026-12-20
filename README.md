@@ -7,6 +7,8 @@
 
 > 由 ReTri 驱动 · 数据全部留在本机 `studio-data/` 目录，不上传任何内容。
 
+![agent工作室画布：分区、图卡、连线、批注与缩略图](assets/screenshot-canvas.png)
+
 ## 功能
 
 | 入口 | 行为 |
