@@ -2,7 +2,7 @@
   "name": "@local/agent-studio",
   "version": "1.2.2",
   "type": "module",
-  "description": "�?agent工作室（无边面板画布）嵌�?DSH：右侧栏「无边面板」tab，默认收起，左缘悬停浮现入口�?,
+  "description": "把 agent工作室（无边面板画布）嵌进 DSH：右侧栏「无边面板」tab，默认收起，左缘悬停浮现入口。",
   "keywords": ["dsh", "deepseek-harness", "agent-studio", "sidebar", "canvas", "plugin"],
   "repository": {
     "type": "git",
@@ -11,7 +11,7 @@
   "homepage": "https://github.com/huanweide/dsh-plugin-agent-studio#readme",
   "license": "MIT",
   "author": {
-    "name": "瑞宝�?(huanweide)",
+    "name": "瑞宝宝 (huanweide)",
     "url": "https://github.com/huanweide"
   },
   "exports": {
