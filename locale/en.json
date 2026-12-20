@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "Agent Studio panel",
+    "description": "Adds a sidebar entry that embeds the local agent-studio canvas (free canvas, flow board, study desk) inside DSH, with editable service URL, reload, and open-in-new-window.",
+    "detail": "docs/DETAIL.md"
+  },
+  "tab": "Agent Studio",
+  "title": "Agent Studio panel",
+  "reload": "Reload",
+  "openNew": "New window",
+  "settings": "Server URL",
+  "save": "Save",
+  "urlLabel": "agent-studio server URL",
+  "probing": "Connecting to the agent-studio server…",
+  "up": "Server online",
+  "down": "Server not running",
+  "downTitle": "agent-studio server not detected",
+  "downBody": "Start the local server in the agent-studio directory, then press Retry:",
+  "downCmd": "node server.mjs",
+  "retry": "Retry",
+  "hint": "Canvas, flow board and study desk in one view; all data stays in local studio-data/."
+}

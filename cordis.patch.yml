@@ -1,0 +1,4 @@
+# agent-studio 无边面板包：只注册一个插件行，界面全部由 Client 半区渲染。
+- insert:
+    - id: agent-studio
+      name: '@local/agent-studio'

@@ -1,0 +1,51 @@
+{
+  "name": "@local/agent-studio",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "把 agent工作室（无边面板画布）嵌进 DSH：右侧栏「无边面板」tab，默认收起，左缘悬停浮现入口。",
+  "keywords": ["dsh", "deepseek-harness", "agent-studio", "sidebar", "canvas", "plugin"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huanweide/dsh-plugin-agent-studio.git"
+  },
+  "homepage": "https://github.com/huanweide/dsh-plugin-agent-studio#readme",
+  "license": "MIT",
+  "author": {
+    "name": "瑞宝宝 (huanweide)",
+    "url": "https://github.com/huanweide"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  }
+}

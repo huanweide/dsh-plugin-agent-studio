@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "无边面板 · agent工作室",
+    "description": "在 DSH 左侧栏加入「无边面板」入口，内嵌本机 agent-studio 画布（自由画布、流程台、学习区），可改服务地址、重载或新窗口打开。",
+    "detail": "docs/DETAIL.md"
+  },
+  "tab": "无边面板",
+  "title": "无边面板 · agent工作室",
+  "reload": "重载",
+  "openNew": "新窗口",
+  "settings": "服务地址",
+  "save": "保存",
+  "urlLabel": "agent-studio 服务地址",
+  "probing": "正在连接 agent-studio 服务…",
+  "up": "服务在线",
+  "down": "服务未启动",
+  "downTitle": "未检测到 agent-studio 服务",
+  "downBody": "在 agent-studio 目录启动本地服务后点「重试」：",
+  "downCmd": "node server.mjs",
+  "retry": "重试",
+  "hint": "画布 · 流程台 · 学习区，一屏直达；数据都在本机 studio-data/ 目录。"
+}
