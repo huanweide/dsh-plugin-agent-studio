@@ -1,4 +1,4 @@
-# dsh-plugin-agent-studio · 无边面板
+﻿# dsh-plugin-agent-studio · 无边面板
 
 [![DSH](https://img.shields.io/badge/DShader%20Harness-%E2%89%A50.3.0--rc.1-1d9e75)](https://github.com/DeepSeek-Harness)
 [![ReTri](https://img.shields.io/badge/%E7%91%9E%E5%AE%9D%E5%AE%9D-ReTri-B8860B)](https://github.com/huanweide)
@@ -40,7 +40,7 @@ dsh plugin --profile <你的profile名> add https://github.com/huanweide/dsh-plu
 到 [Releases](https://github.com/huanweide/dsh-plugin-agent-studio/releases) 下载 `dsh-plugin-agent-studio-<version>.tgz`，DSH 插件页面「从文件安装」或：
 
 ```sh
-dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.2.3.tgz
+dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.2.4.tgz
 ```
 
 ### 方式 C · git 直装
