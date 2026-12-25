@@ -1,6 +1,6 @@
 ﻿{
   "name": "@local/agent-studio",
-  "version": "1.2.4",
+  "version": "1.3.0",
   "type": "module",
   "description": "把 agent工作室（无边面板画布）嵌进 DSH：右侧栏「无边面板」tab，默认收起，左缘悬停浮现入口。",
   "keywords": ["dsh", "deepseek-harness", "agent-studio", "sidebar", "canvas", "plugin"],
