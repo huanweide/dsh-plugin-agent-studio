@@ -20,7 +20,7 @@
 - **不注册常驻按钮**：左侧栏底部保持干净，只有左缘 hover 才出现入口（v1.2）。
 - **健康探测**：`/api/metrics` 4 秒超时，状态点三态（ probing / 在线 / 离线）。
 - **服务地址可改**：默认 `http://127.0.0.1:8780`，localStorage 记忆。
-- **配套本体 v1.5.0（2026-12-25）**：面板里直接得到 agent-studio 新能力——Agent 分类与工作树、越界写 409 + 说明、即时对接（`agent.handoff` 立即生效·待确认）、工作室提醒、工位卡与产出总览、`agent.ask {to:"主人"}` 红点+提示音、成果免确认。插件仍是 iframe 壳，代码不变，更新 agent-studio 本体即可。
+- **配套本体 v1.6.0（2026-12-25）**：面板里直接得到 agent-studio 新能力——顶栏「图谱」三栏脑图（谁 → 功能 → 代码块/可交互 HTML 构想/实拍对照，表面只露短字段、点开看路径行段/代码片段/可交互构想/对照大图）、`atlas.node/link` 搭图、共享卡自动提醒双方 `agent.msg` 对齐；以及 v1.5 的 Agent 分类与工作树、越界写 409 + 说明、即时对接、工作室提醒、工位卡与产出总览、`agent.ask {to:"主人"}` 红点+提示音、成果免确认。插件仍是 iframe 壳，代码不变，更新 agent-studio 本体即可。
 
 ## 安装
 
@@ -41,7 +41,7 @@ dsh plugin --profile <你的profile名> add https://github.com/huanweide/dsh-plu
 到 [Releases](https://github.com/huanweide/dsh-plugin-agent-studio/releases) 下载 `dsh-plugin-agent-studio-<version>.tgz`，DSH 插件页面「从文件安装」或：
 
 ```sh
-dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.3.0.tgz
+dsh plugin --profile <你的profile名> add ./dsh-plugin-agent-studio-1.3.1.tgz
 ```
 
 ### 方式 C · git 直装
